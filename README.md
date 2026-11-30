@@ -4,11 +4,11 @@
   </a>
     <br />
     <br />
-  <h1 align="center">OPC Router Helm Chart</h1>
+  <h1 align="center">connubes OPC Router Helm Chart</h1>
   <p align="center">
-    OPC Router Helm Chart for the deployment of the OPC Router in a kubernetes cluster.
+    connubes OPC Router Helm Chart for the deployment of the connubes OPC Router in a Kubernetes cluster.
     <br />
-    <a href="https://opc-router.com/?utm_source=GitHub&utm_medium=HelmChart&utm_campaign=OpcRouterChart"><strong>OPC Router</strong></a>
+    <a href="https://opc-router.com/?utm_source=GitHub&utm_medium=HelmChart&utm_campaign=OpcRouterChart"><strong>connubes OPC Router</strong></a>
     -
     <a href="https://www.opc-router.com/contact-and-support/?utm_source=GitHub&utm_medium=HelmChart&utm_campaign=OpcRouterChart"><strong>Contact</strong></a>
     <br />
